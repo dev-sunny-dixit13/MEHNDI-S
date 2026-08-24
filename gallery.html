@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Mehndi Catalog</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header class="header">
+
+    <div class="logo">
+        🌿 <span>Mehndi Catalog</span>
+    </div>
+
+    <nav class="navbar">
+
+        <a href="index.html" class="active">Home</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+
+    </nav>
+
+    <button id="theme-btn">🌙</button>
+
+</header>
+
+<!-- ================= HERO ================= -->
+
+<section class="gallery-hero">
+
+    <h1>Mehndi Design Gallery</h1>
+
+    <p>Explore Beautiful Mehndi Designs for Every Occasion</p>
+
+    <input
+    type="text"
+    id="search"
+    placeholder="🔍 Search Designs...">
+
+</section>
+
+<!-- ================= FILTER BUTTONS ================= -->
+
+<section class="filter-buttons">
+
+    <button onclick="filterDesign('all')">All</button>
+
+    <button onclick="filterDesign('bridal')">Bridal</button>
+
+    <button onclick="filterDesign('arabic')">Arabic</button>
+
+    <button onclick="filterDesign('simple')">Simple</button>
+
+    <button onclick="filterDesign('modern')">Modern</button>
+
+    <button onclick="filterDesign('festival')">Festival</button>
+
+</section>
+
+<!-- ================= GALLERY ================= -->
+
+<section class="gallery">
+
+    <!-- Bridal -->
+
+    <div class="card bridal">
+        <img src="WhatsApp Image 2026-07-05 at 3.18.05 PM.jpeg" alt="">
+        <h3>Bridal Design</h3>
+
+        <div class="card-buttons">
+            <button><i class="fa-solid fa-heart"></i></button>
+
+            <a href="ChatGPT Image Jul 5, 2026, 10_29_50 AM.png" download>
+                <button><i class="fa-solid fa-download"></i></button>
+            </a>
+        </div>
+    </div>
+
+    <div class="card bridal">
+        <img src="ChatGPT Image Jul 5, 2026, 10_21_18 AM.png" alt="">
+        <h3>Royal Bridal</h3>
+
+        <div class="card-buttons">
+            <button><i class="fa-solid fa-heart"></i></button>
+
+            <a href="ChatGPT Image Jul 5, 2026, 10_39_23 AM.png" download>
+                <button><i class="fa-solid fa-download"></i></button>
+            </a>
+        </div>
+    </div>
+
+    <!-- Arabic -->
+
+    <div class="card arabic">
+        <img src="WhatsApp Image 2026-07-05 at 3.18.05 PM (4).jpeg" alt="">
+        <h3>Arabic Mehndi</h3>
+
+        <div class="card-buttons">
+            <button><i class="fa-solid fa-heart"></i></button>
+
+            <a href="WhatsApp Image 2026-07-05 at 3.18.05 PM (3).jpeg" download>
+                <button><i class="fa-solid fa-download"></i></button>
+            </a>
+        </div>
+    </div>
+
+    <div class="card arabic">
+        <img src="WhatsApp Image 2026-07-05 at 3.18.05 PM (1).jpeg" alt="">
+        <h3>Floral Arabic</h3>
+
+        <div class="card-buttons">
+            <button><i class="fa-solid fa-heart"></i></button>
+
+            <a href="WhatsApp Image 2026-07-05 at 3.18.05 PM (2).jpeg" download>
+                <button><i class="fa-solid fa-download"></i></button>
+            </a>
+        </div>
+    </div>
+
+    <!-- Simple -->
+
+    <div class="card simple">
+        <img src="sejal01.jpeg" alt="">
+        <h3>Simple Design</h3>
+
+        <div class="card-buttons">
+            <button><i class="fa-solid fa-heart"></i></button>
+
+            <a href="" download>
+                <button><i class="fa-solid fa-download"></i></button>
+            </a>
+        </div>
+    </div>
+
+    <div class="card simple">
+        <img src="sejal02.jpeg" download alt="">
+        <h3>Easy Mehndi</h3>
+
+        <div class="card-buttons">
+            <button><i class="bridal mehndi/imges/sejal07.jpeg"></i></button>
+
+            <a href="sejal07.jpeg" download>
+                <button><i class="fa-solid fa-download"></i></button>
+            </a>
+        </div>
+    </div>
+
+    <!-- Modern -->
+
+    <div class="card modern">
+        <img src="sejal08.jpeg" alt="">
+        <h3>Modern Style</h3>
+
+        <div class="card-buttons">
+            <button><i class="fa-solid fa-heart"></i></button>
+
+            <a href="modern1.jpg" download>
+                <button><i class="fa-solid fa-download"></i></button>
+            </a>
+        </div>
+    </div>
+
+    <div class="card modern">
+        <img src="sejal12.jpeg" alt="">
+        <h3>Minimal Mehndi</h3>
+
+        <div class="card-buttons">
+            <button><i class="fa-solid fa-heart"></i></button>
+
+            <a href="images/modern2.jpg" download>
+                <button><i class="fa-solid fa-download"></i></button>
+            </a>
+        </div>
+    </div>
+
+    <!-- Festival -->
+
+    <div class="card festival">
+        <img src="sejal04.jpeg" alt="">
+        <h3>Eid Special</h3>
+
+        <div class="card-buttons">
+            <button><i class="fa-solid fa-heart"></i></button>
+
+            <a href="sejal10.jpeg" download>
+                <button><i class="fa-solid fa-download"></i></button>
+            </a>
+        </div>
+    </div>
+
+    <div class="card festival">
+        <img src="sejal05.jpeg" alt="">
+        <h3>Karwa Chauth</h3>
+
+        <div class="card-buttons">
+            <button><i class="fa-solid fa-heart"></i></button>
+
+            <a href="sejal11.jpeg" download>
+                <button><i class="fa-solid fa-download"></i></button>
+            </a>
+        </div>
+    </div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <p>© 2026 Mehndi Catalog | All Rights Reserved</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
